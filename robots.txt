@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://guigomesof.github.io/milestone-studio-teste/sitemap.xml
